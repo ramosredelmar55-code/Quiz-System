@@ -1,0 +1,69 @@
+/* Center container for high scores page */
+#highscore {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; /* centers text */
+}
+
+/* High Scores List */
+#highScoresList {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Individual high score items */
+.high-score {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    text-align: center; /* center each score */
+    transition: transform 0.2s ease;
+}
+
+.high-score:hover {
+    transform: scale(1.025);
+}
+
+/* Reset High Scores Button */
+#resetBtn {
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    background-color: #e63946; /* red warning color */
+    color: #fff;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1.6rem;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+#resetBtn:hover {
+    background-color: #d62828;
+    transform: scale(1.03);
+}
+
+#resetBtn:active {
+    transform: scale(0.98);
+}
+
+#resetBtn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.4);
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .high-score {
+        font-size: 2rem;
+    }
+
+    #resetBtn {
+        font-size: 1.4rem;
+        padding: 0.8rem 1.5rem;
+    }
+}

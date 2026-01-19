@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What does MySQL stand for?",
+    "choice1": "My Structured Query Language",
+    "choice2": "My Simple Query Language",
+    "choice3": "My Server Query Language",
+    "choice4": "My System Query Language",
+    "answer": 1
+  },
+  {
+    "question": "Which SQL statement is used to retrieve data from a database?",
+    "choice1": "GET",
+    "choice2": "OPEN",
+    "choice3": "SELECT",
+    "choice4": "FETCH",
+    "answer": 3
+  },
+  {
+    "question": "Which SQL keyword is used to sort the result set?",
+    "choice1": "SORT BY",
+    "choice2": "ORDER BY",
+    "choice3": "GROUP BY",
+    "choice4": "ALIGN BY",
+    "answer": 2
+  },
+  {
+    "question": "Which SQL statement is used to insert new data into a table?",
+    "choice1": "ADD",
+    "choice2": "INSERT INTO",
+    "choice3": "UPDATE",
+    "choice4": "CREATE",
+    "answer": 2
+  },
+  {
+    "question": "Which SQL statement is used to update existing data?",
+    "choice1": "SAVE",
+    "choice2": "MODIFY",
+    "choice3": "UPDATE",
+    "choice4": "CHANGE",
+    "answer": 3
+  },
+  {
+    "question": "Which SQL clause is used to filter records?",
+    "choice1": "WHERE",
+    "choice2": "FILTER",
+    "choice3": "HAVING",
+    "choice4": "LIMIT",
+    "answer": 1
+  },
+  {
+    "question": "Which symbol is used as a wildcard in SQL?",
+    "choice1": "*",
+    "choice2": "%",
+    "choice3": "#",
+    "choice4": "&",
+    "answer": 2
+  },
+  {
+    "question": "Which SQL statement deletes data from a table?",
+    "choice1": "REMOVE",
+    "choice2": "DROP",
+    "choice3": "DELETE",
+    "choice4": "CLEAR",
+    "answer": 3
+  },
+  {
+    "question": "Which SQL command is used to create a table?",
+    "choice1": "MAKE TABLE",
+    "choice2": "CREATE TABLE",
+    "choice3": "NEW TABLE",
+    "choice4": "ADD TABLE",
+    "answer": 2
+  },
+  {
+    "question": "Which MySQL data type is used to store text?",
+    "choice1": "INT",
+    "choice2": "FLOAT",
+    "choice3": "VARCHAR",
+    "choice4": "BOOLEAN",
+    "answer": 3
+  }
+]

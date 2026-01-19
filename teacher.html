@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Teacher Quiz Editor</title>
+  <link rel="stylesheet" href="app.css" />
+  <link rel="stylesheet" href="teacher.css" />
+</head>
+<body>
+
+<div class="container flex-column">
+
+  <!-- LOGIN -->
+  <div id="loginBox">
+    <h2>Teacher Login</h2>
+    <input type="password" id="password" placeholder="Enter teacher password" />
+    <button class="btn" onclick="login()">Login</button>
+    <a class="btn" href="index.html">Back to Main Menu</a>
+    <p id="loginError"></p>
+  </div>
+
+  <!-- EDITOR -->
+  <div id="editor" class="hidden">
+    <h2>Quiz Editor (Teachers Only)</h2>
+
+    <a class="btn" href="index.html">Back to Main Menu</a>
+
+    <input id="question" placeholder="Question" />
+    <input id="c1" placeholder="Choice 1" />
+    <input id="c2" placeholder="Choice 2" />
+    <input id="c3" placeholder="Choice 3" />
+    <input id="c4" placeholder="Choice 4" />
+
+    <select id="answer">
+      <option value="">Correct Answer</option>
+      <option value="1">Choice 1</option>
+      <option value="2">Choice 2</option>
+      <option value="3">Choice 3</option>
+      <option value="4">Choice 4</option>
+    </select>
+
+    <button class="btn" onclick="addQuestion()">Add Question</button>
+    <button class="btn" onclick="exportJSON()">Export JSON</button>
+
+    <h3>Saved Questions</h3>
+    <ul id="questionList"></ul>
+  </div>
+
+</div>
+
+<script src="teacher.js"></script>
+</body>
+</html>
